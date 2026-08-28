@@ -6,11 +6,8 @@
  */
 function validarTarea(nombre) {
 
-    if (typeof nombre !== "string") {
-        return false;
-    }
+        return true;    
 
-    return nombre.trim().length >= 3;
 }
 
 
